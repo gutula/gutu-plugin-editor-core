@@ -1,0 +1,14 @@
+{
+  "name": "@gutu-plugin/editor-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/editor-core/src/host-plugin/index.ts"
+  },
+  "dependencies": {
+    "yjs": "*",
+    "y-protocols": "*",
+    "lib0": "*"
+  }
+}
